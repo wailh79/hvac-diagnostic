@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #080c10; --surface: #0d1117; --surface2: #161b22;
+  --border: #21262d; --border2: #30363d;
+  --accent: #f0a500; --accent2: #e8850a;
+  --accent-dim: rgba(240,165,0,0.12); --accent-glow: rgba(240,165,0,0.25);
+  --text: #e6edf3; --text2: #8b949e; --text3: #484f58;
+  --green: #3fb950; --red: #f85149;
+}
+html, body { height: 100%; background: var(--bg); }
+body { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+* { scrollbar-width: thin; scrollbar-color: var(--border2) transparent; }
+*::-webkit-scrollbar { width: 4px; }
+*::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
